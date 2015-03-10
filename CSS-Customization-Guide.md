@@ -77,7 +77,6 @@ height: 40px;
 -moz-box-shadow: 0 1px 1px rgba(0, 0, 0, 0.59);
 -webkit-box-shadow: 0 1px 1px rgba(0, 0, 0, 0.59);
 box-shadow: 0 1px 1px rgba(0, 0, 0, 0.59);
-background-image: url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiA/Pgo8c3ZnIHhtbG5zPSJod…IgeT0iMCIgd2lkdGg9IjEiIGhlaWdodD0iMSIgZmlsbD0idXJsKCNoYXQwKSIgLz4KPC9zdmc+);
 background-image: -moz-linear-gradient(90deg, #1392dc 0%, #069df4 100%);
 background-image: -o-linear-gradient(90deg, #1392dc 0%, #069df4 100%);
 background-image: -webkit-linear-gradient(90deg, #1392dc 0%, #069df4 100%);
